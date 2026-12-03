@@ -3,169 +3,193 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Personal Profile</title>
+    <title>Qiuyi Luo — Astronomer</title>
+    <meta name="description" content="Qiuyi Luo, project assistant professor at The University of Tokyo, studying the formation of multiple stellar systems.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <div class="plot-backdrop" aria-hidden="true">
-      <div class="plot-frame plot-one"></div>
-      <div class="plot-frame plot-two"></div>
-      <div class="plot-frame plot-three"></div>
-    </div>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Home">
-        <span class="brand-mark">✦</span>
-        <span>Qiuyi Luo</span>
-      </a>
-      <nav aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Profile</a>
+    <header class="bar">
+      <a class="mark" href="#top" aria-label="Home"><i></i>Qiuyi Luo</a>
+      <nav aria-label="Primary">
+        <a href="#about"><span>01</span>About</a>
+        <a href="#research"><span>02</span>Research</a>
+        <a href="#work"><span>03</span>Work</a>
+        <a href="#now"><span>04</span>Now</a>
+        <a href="#contact"><span>05</span>Contact</a>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Astronomy · Star Formation</p>
-          <h1 id="hero-title">Hi, I'm <span>Qiuyi Luo</span>.</h1>
-          <p class="lede">
-            <h1>Welcome!</h1>
-            I am currently a project assistant professor at The University of Tokyo.
-            My work explores how stars form in the cold, dusty regions of molecular clouds in our Milky Way.
-            <p> I love anything that sparks my curiosity and creativity -- the universe comes first. I care deeply about music and art, and I enjoy simple forms of exercise </p>
-          <div class="hero-actions" aria-label="Profile actions">
-            <a class="button primary" href="#projects">View Projects</a>
-            <a class="button secondary" href="#contact">My information</a>
-          </div>
+      <!-- Hero -->
+      <section class="hero grid">
+        <div class="hero-text">
+          <p class="label">Astronomy / Star Formation</p>
+          <h1>Qiuyi<br>Luo</h1>
+          <p class="statement">
+            I study how stars are born together — in the cold, dusty
+            regions of molecular clouds in our Milky Way.
+          </p>
         </div>
-        <div class="hero-art" aria-label="Astronomy desk illustration">
-          <img src="assets/qiuyi_UTokyo.JPG" alt="Soft astronomy-inspired workspace illustration">
-          <div class="avatar-card">
-            <div class="avatar-placeholder" aria-hidden="true">QY</div>
-            <div>
-              <strong>Contact information </strong>
-              <span>Email:qiuyiluo_at_g.ecc.u-tokyo.ac.jp</span>
-            </div>
-          </div>
-        </div>
+        <figure class="hero-photo">
+          <img src="assets/qiuyi_UTokyo.jpg" alt="Qiuyi Luo at The University of Tokyo">
+          <figcaption>The University of Tokyo</figcaption>
+        </figure>
       </section>
 
-      <section id="about" class="section split">
-        <div>
-          <p class="section-kicker">About</p>
-          <h2>I study how stars are born together.
-</h2>
-        </div>
-        <div class="prose">
-          <p>
-            My research interest is the formation of multiple stellar systems. I study how dense gas fragments during the earliest stage of star formation, and how these fragments grow into binaries, triples and higher order systems.
-            Using radio observations from interferometric such as ALMA, VLA, we look into embedded star-forming regions across the Milky Way, where young stars are still hidden within their natal gas and dust. 
-            
+      <!-- Facts line -->
+      <dl class="facts grid">
+        <div><dt>Position</dt><dd>Project Assistant Professor</dd></div>
+        <div><dt>Affiliation</dt><dd>The University of Tokyo</dd></div>
+        <div><dt>Focus</dt><dd>Multiple stellar systems</dd></div>
+        <div><dt>Instruments</dt><dd>ALMA, VLA</dd></div>
+      </dl>
+
+      <!-- 01 About -->
+      <section id="about" class="section grid">
+        <header class="section-head">
+          <span class="num">01</span>
+          <h2>About</h2>
+        </header>
+        <div class="section-body prose">
+          <p class="lead">
             The formation of multiple systems is a story of growth across space and time.
+          </p>
+          <p>
+            My research interest is the formation of multiple stellar systems. I study how
+            dense gas fragments during the earliest stage of star formation, and how these
+            fragments grow into binaries, triples and higher-order systems.
+          </p>
+          <p>
+            Using radio observations from interferometers such as ALMA and the VLA, I look
+            into embedded star-forming regions across the Milky Way, where young stars are
+            still hidden within their natal gas and dust.
+          </p>
+          <p class="aside">
+            Beyond research, I love anything that sparks curiosity and creativity — the
+            universe comes first. I care deeply about music and art, and enjoy simple forms
+            of exercise.
           </p>
         </div>
       </section>
 
-      <section id="research" class="section">
-        <div class="section-heading">
-          <p class="section-kicker">Research</p>
-          <h2>Things I am curious about</h2>
-        </div>
-        <div class="plot-strip" aria-label="Research plot placeholders">
-          <figure>
-            <img src="assets/environment1.jpg" alt="Research plot placeholder 1">
-            <figcaption>Where do multiple stellar systems form?</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/birthroad1.jpg" alt="Research plot placeholder 2">
-            <figcaption>What are they born from?</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/quadruple1.png" alt="Research plot placeholder 3">
-            <figcaption>How do they form and evolve?</figcaption>
-          </figure>
-        </div>
-        <div class="pill-grid" aria-label="Research interest placeholders">
-          <span>Star-forming environments</span>
-          <span>Protostellar core</span>
-          <span>Multiplicity</span>
-          <span>Core fragmentation</span>
-          <span>Disk fragmentation</span>
+      <!-- 02 Research -->
+      <section id="research" class="section grid">
+        <header class="section-head">
+          <span class="num">02</span>
+          <h2>Research</h2>
+        </header>
+        <div class="section-body">
+          <p class="intro">Three questions I keep returning to.</p>
+          <div class="questions">
+            <figure>
+              <div class="frame"><img src="assets/environment1.jpg" alt="Star-forming region with gas and dust"></div>
+              <figcaption><span>Q1</span>Where do multiple stellar systems form?</figcaption>
+            </figure>
+            <figure>
+              <div class="frame"><img src="assets/birthroad1.jpg" alt="Stages of star formation from cloud to planetary system"></div>
+              <figcaption><span>Q2</span>What are they born from?</figcaption>
+            </figure>
+            <figure>
+              <div class="frame"><img src="assets/quadruple1.png" alt="Simulated spiral structure"></div>
+              <figcaption><span>Q3</span>How do they form and evolve?</figcaption>
+            </figure>
+          </div>
+          <ul class="keywords" aria-label="Research interests">
+            <li>Star-forming environments</li>
+            <li>Protostellar cores</li>
+            <li>Multiplicity</li>
+            <li>Core fragmentation</li>
+            <li>Disk fragmentation</li>
+          </ul>
         </div>
       </section>
 
-      <section id="projects" class="section">
-        <div class="section-heading">
-          <p class="section-kicker">Selected Work</p>
-          <h2>Projects</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <span class="card-index">DIHCA survey</span>
-            <h3>The Formation of Low-mass Multiple Systems in High-mass Cluster-forming Regions</h3>
-            <p></p>
-            <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae371f" aria-label="Project link">Link</a>
-          </article>
-          <article class="project-card">
-            <span class="card-index">ALMASOP survey</span>
-            <h3>A Forming Quadruple System with Continuum “Ribbons” and Intricate Outflows</h3>
-            <p></p>
-            <a href="https://iopscience.iop.org/article/10.3847/2041-8213/acdddf" aria-label="Project link">Link</a>
-          </article>
-          <article class="project-card">
-            <span class="card-index">ALMASOP survey</span>
-            <h3>How Do Dense Core Properties Affect the Multiplicity of Protostars?</h3>
-            <p></p>
-            <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ac66d9" aria-label="Project link">Link</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="section timeline-section">
-        <div class="section-heading">
-          <p class="section-kicker">Now</p>
-          <h2>Current focus</h2>
-        </div>
-        <div class="timeline">
-          <div>
-            <time>2026</time>
-            <p>Conducting a statistical survey of multiplicity across diverse galactic environments. </p>
-          </div>
-          <div>
-            <time>FOCUS</time>
-            <p>Linking multi-band observations to the formation mechanisms that shape multiplicity across low- and high-mass star-forming environments.</p>
-          </div>
-          <div>
-            <time>DEVELOPING</time>
-            <p>Developing source-matching to connect young stars with their natal cores and assess chance alignment effects in dense environments.
-</p>
-          </div>
+      <!-- 03 Work -->
+      <section id="work" class="section grid">
+        <header class="section-head">
+          <span class="num">03</span>
+          <h2>Selected work</h2>
+        </header>
+        <div class="section-body">
+          <ol class="works">
+            <li>
+              <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae371f">
+                <span class="survey">DIHCA survey</span>
+                <span class="title">The Formation of Low-mass Multiple Systems in High-mass Cluster-forming Regions</span>
+                <span class="journal">ApJ <em>↗</em></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://iopscience.iop.org/article/10.3847/2041-8213/acdddf">
+                <span class="survey">ALMASOP survey</span>
+                <span class="title">A Forming Quadruple System with Continuum “Ribbons” and Intricate Outflows</span>
+                <span class="journal">ApJL <em>↗</em></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ac66d9">
+                <span class="survey">ALMASOP survey</span>
+                <span class="title">How Do Dense Core Properties Affect the Multiplicity of Protostars?</span>
+                <span class="journal">ApJ <em>↗</em></span>
+              </a>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <section id="contact" class="section contact">
-        <div>
-          <p class="section-kicker">Contact</p>
-          <h2>Let's connect</h2>
-          <p>^_^</p>
+      <!-- 04 Now -->
+      <section id="now" class="section grid">
+        <header class="section-head">
+          <span class="num">04</span>
+          <h2>Now</h2>
+        </header>
+        <div class="section-body">
+          <dl class="now">
+            <div>
+              <dt>2026</dt>
+              <dd>Conducting a statistical survey of multiplicity across diverse galactic environments.</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Linking multi-band observations to the formation mechanisms that shape multiplicity across low- and high-mass star-forming environments.</dd>
+            </div>
+            <div>
+              <dt>Developing</dt>
+              <dd>Source-matching to connect young stars with their natal cores, and to assess chance-alignment effects in dense environments.</dd>
+            </div>
+          </dl>
         </div>
-        <div class="contact-links">
-          <a href="mailto:luoqiuyi233@gmail.com">Email</a>
-          <a href="https://github.com/qiuyi-luo">GitHub</a>
-          <a href="https://orcid.org/0000-0003-4506-3171">ORCID</a>
-          <a href="assets/CV_Qiuyi.pdf">CV</a>
+      </section>
+
+      <!-- 05 Contact -->
+      <section id="contact" class="section grid">
+        <header class="section-head">
+          <span class="num">05</span>
+          <h2>Contact</h2>
+        </header>
+        <div class="section-body">
+          <p class="contact-lead">Let’s connect.</p>
+          <ul class="links">
+            <li><span>Work</span><p>qiuyiluo [at] g.ecc.u-tokyo.ac.jp</p></li>
+            <li><span>Personal</span><a href="mailto:luoqiuyi233@gmail.com">luoqiuyi233@gmail.com</a></li>
+            <li><span>GitHub</span><a href="https://github.com/qiuyi-luo">github.com/qiuyi-luo</a></li>
+            <li><span>ORCID</span><a href="https://orcid.org/0000-0003-4506-3171">0000-0003-4506-3171</a></li>
+            <li><span>CV</span><a href="assets/CV_Qiuyi.pdf">Download PDF</a></li>
+          </ul>
         </div>
       </section>
     </main>
 
-    <footer>
+    <footer class="grid">
       <span>© <span id="year">2026</span> Qiuyi Luo</span>
-      <span>Fate shines as brightly as the stars</span>
+      <span class="motto">Fate shines as brightly as the stars.</span>
     </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
